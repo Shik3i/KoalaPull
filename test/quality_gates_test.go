@@ -190,7 +190,7 @@ func TestWorkflowsUsePatchedToolchains(t *testing.T) {
 	for _, wf := range []string{"release.yml", "ci.yml"} {
 		data := mustReadRepoFile(t, ".github", "workflows", wf)
 		for _, want := range []string{
-			"go-version: \"1.26.10\"",
+			"go-version: \"1.26.11\"",
 			"node-version: \"22\"",
 		} {
 			if !strings.Contains(data, want) {
